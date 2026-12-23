@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GDA — Contact</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="bg-canvas"></canvas>
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+
+  <header>
+    <nav class="nav">
+      <a href="index.html" class="logo">GDA</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+        <li><button class="btn btn-admin" data-admin-toggle>Admin Login</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1 class="section-title">Contact <span class="gradient-text">GDA</span></h1>
+    <p class="section-lead">Send inquiries to <code>operagxfujitsu@gmail.com</code> or <code>taha.maged@hotmail.com</code>.</p>
+
+    <div class="notice">
+      Default admin passphrase: <code>gda-admin</code> (change <code>adminPassphrase</code> in <code>script.js</code> and set <code>ADMIN_KEY</code> when running <code>server.js</code>).
+    </div>
+
+    <div class="two-col">
+      <form class="form-box card" id="contact-form">
+        <h3>Send Message</h3>
+        <label>Send To
+          <select id="recipient">
+            <option value="operagxfujitsu@gmail.com">operagxfujitsu@gmail.com</option>
+            <option value="taha.maged@hotmail.com">taha.maged@hotmail.com</option>
+          </select>
+        </label>
+        <label>Your Name <input type="text" id="name" required placeholder="Your name" /></label>
+        <label>Your Email <input type="email" id="email" required placeholder="you@example.com" /></label>
+        <label>Message <textarea id="message" rows="5" required placeholder="Write your message here..."></textarea></label>
+        <button type="submit" class="btn btn-primary">Submit &amp; Open in Email App</button>
+        <div class="status-banner" id="form-status"></div>
+      </form>
+
+      <div class="card">
+        <h3>Message Log / Inbox (Admin)</h3>
+        <p>Locked from public visitors. Unlock via <strong>Admin Login</strong> to inspect or export.</p>
+        <div class="account-actions admin-only-inline">
+          <button class="btn" id="export-messages">Export JSON</button>
+          <button class="btn btn-danger" id="clear-messages">Clear Log</button>
+        </div>
+        <div class="msg-list" id="inbox-list"></div>
+      </div>
+    </div>
+
+    <section style="margin-top:3rem; max-width:680px;">
+      <h2 style="margin-bottom:1rem;">FAQ</h2>
+      <div class="faq-item">
+        <button class="faq-q">Which accounts belong to GDA? <span>+</span></button>
+        <div class="faq-a">Only operagxfujitsu@gmail.com and taha.maged@hotmail.com.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">How do I protect the server inbox? <span>+</span></button>
+        <div class="faq-a">Start with <code>ADMIN_KEY=your-secret npm start</code>; <code>GET</code> and <code>DELETE /api/messages</code> require <code>x-admin-key</code>.</div>
+      </div>
+    </section>
+  </main>
+
+  <footer>&copy; 2026 GDA. All rights reserved.</footer>
+  <script src="script.js"></script>
+</body>
+</html>

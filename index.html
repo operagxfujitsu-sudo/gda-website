@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GDA — Home</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="bg-canvas"></canvas>
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+
+  <header>
+    <nav class="nav">
+      <a href="index.html" class="logo">GDA</a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><button class="btn btn-admin" data-admin-toggle>Admin Login</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <span class="badge">Dynamic Multi-Page Site • Admin-Locked v2</span>
+      <h1>Build Bold.<br /><span class="gradient-text">Ship Fast with GDA.</span></h1>
+      <p class="subtitle">
+        Public visitors can browse projects and send messages; editing projects and reading the inbox require Admin Login.
+      </p>
+      <div class="btn-row">
+        <a href="projects.html" class="btn btn-primary">Explore Projects</a>
+        <a href="contact.html" class="btn">Contact GDA</a>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h3>Read-Only Projects</h3>
+        <p>Visitors can filter and inspect projects, while add/remove/reset controls stay locked.</p>
+      </div>
+      <div class="card">
+        <h3>Protected Inbox</h3>
+        <p>Message Log, JSON export, and Clear Log remain hidden until Admin Login succeeds.</p>
+      </div>
+      <div class="card">
+        <h3>Server Key Guard</h3>
+        <p><code>server.js</code> requires <code>x-admin-key</code> to read or clear stored messages.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>&copy; 2026 GDA. All rights reserved.</footer>
+  <script src="script.js"></script>
+</body>
+</html>

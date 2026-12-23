@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GDA — About Us</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="bg-canvas"></canvas>
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+
+  <header>
+    <nav class="nav">
+      <a href="index.html" class="logo">GDA</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About Us</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><button class="btn btn-admin" data-admin-toggle>Admin Login</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1 class="section-title">About <span class="gradient-text">GDA</span></h1>
+    <p class="section-lead">
+      Official GDA accounts rendered dynamically from <code>OFFICIAL_ACCOUNTS</code> in <code>script.js</code>.
+    </p>
+    <section class="grid" id="accounts-grid"></section>
+  </main>
+
+  <footer>&copy; 2026 GDA. All rights reserved.</footer>
+  <script src="script.js"></script>
+</body>
+</html>

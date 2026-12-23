@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GDA — Projects</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="bg-canvas"></canvas>
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+
+  <header>
+    <nav class="nav">
+      <a href="index.html" class="logo">GDA</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="projects.html" class="active">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><button class="btn btn-admin" data-admin-toggle>Admin Login</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1 class="section-title">GDA <span class="gradient-text">Projects</span></h1>
+    <p class="section-lead">Filter and view projects. Use <strong>Admin Login</strong> in the header to add, remove, or reset.</p>
+
+    <div class="filter-bar">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="web">Web</button>
+      <button class="filter-btn" data-filter="design">Design</button>
+      <button class="filter-btn" data-filter="systems">Systems</button>
+      <button class="btn admin-only-inline" id="reset-projects" style="margin-left:auto;">Reset Defaults</button>
+    </div>
+
+    <section class="grid" id="projects-grid"></section>
+
+    <section class="card admin-only" style="margin-top:2.4rem; max-width:680px;">
+      <h3>Add New Project (Admin)</h3>
+      <form class="form-box" id="add-project-form" style="margin-top:0.8rem;">
+        <label>Title <input type="text" id="proj-title" required placeholder="Project name" /></label>
+        <label>Category
+          <select id="proj-category">
+            <option value="web">Web</option>
+            <option value="design">Design</option>
+            <option value="systems">Systems</option>
+          </select>
+        </label>
+        <label>Short Summary <input type="text" id="proj-summary" required placeholder="One-line overview" /></label>
+        <label>Details <textarea id="proj-details" rows="3" placeholder="Full description for the modal"></textarea></label>
+        <button type="submit" class="btn btn-primary">Add Project</button>
+      </form>
+    </section>
+  </main>
+
+  <div class="modal" id="project-modal">
+    <div class="modal-content">
+      <span class="tag" id="modal-tag"></span>
+      <h2 id="modal-title" style="margin-bottom:0.6rem;"></h2>
+      <p id="modal-desc" style="color:var(--muted); margin-bottom:1.4rem;"></p>
+      <button class="btn btn-primary" id="modal-close">Close</button>
+    </div>
+  </div>
+
+  <footer>&copy; 2026 GDA. All rights reserved.</footer>
+  <script src="script.js"></script>
+</body>
+</html>

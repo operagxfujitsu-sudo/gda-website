@@ -1,0 +1,12 @@
+{
+  "name": "gda-dynamic-website",
+  "version": "2.1.0",
+  "description": "Dynamic multi-page GDA website with admin-protected Express inbox API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}
